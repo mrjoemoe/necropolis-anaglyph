@@ -1,0 +1,32 @@
+# Configurable anaglyph - plain English colors
+# Choose palette by filter: palette_red.yaml, palette_green.yaml, palette_blue.yaml
+# Edit color_map.yaml to change which RGB codes each color name maps to.
+#
+# Run (from project root): python3 src/configurable/anaglyph_configurable.py -c src/configurable/config.yaml
+
+palette_file: "palette_red.yaml"
+# palette_file: "palette_green.yaml"
+# palette_file: "palette_blue.yaml"
+
+message:
+  - "  I       A  M"
+  - "   T  H  E"
+  - "   K  E  E  P  E  R"
+  - "   O  F"
+  - "   S  O  R  R  O  W"
+  - "   I  F      Y  O  U"
+  - "   C  A  T  C  H"
+  - " M  Y    D  R I F  T"
+pixel: 4
+padding: 1
+font_size: 70  # override: larger = bigger text (default auto from width)
+font_path: "/System/Library/Fonts/Supplemental/Luminari.ttf"  # medieval Uncial (Latin); or Trattatello
+text_offset_x: 0  # pixels: negative = left, positive = right
+text_offset_y: 40  # pixels: negative = up, positive = down
+line_spacing: 15  # extra pixels between lines (e.g. 8, 12)
+halo_radius: 1
+mute_colors: 0
+width: 595
+height: 840
+output: "out-finals/4-sorrow.png"
+# seed: 42

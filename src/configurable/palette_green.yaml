@@ -1,0 +1,85 @@
+# Plain English color palette for GREEN filter anaglyph.
+# Green filter passes G, blocks R and B. Message = dark (low G), halo = light (high G).
+#
+# Buckets (from anaglyph_filter_analysis.md):
+#   text_colors:      Dark through green filter - red, blue, magenta/purple (G≈0)
+#   background_colors: Light through green filter - green, yellow, cyan, white
+#   noise_colors:     Rest of image - random mix
+
+available_colors:
+  - red
+  - light red
+  - dark red
+  - orange
+  - light orange
+  - dark orange
+  - yellow
+  - light yellow
+  - dark yellow
+  - green
+  - light green
+  - dark green
+  - cyan
+  - light cyan
+  - dark cyan
+  - blue
+  - light blue
+  - dark blue
+  - purple
+  - light purple
+  - dark purple
+  - white
+  - gray
+  - black
+
+# Message (dark through green filter - low G)
+text_colors:
+  - red
+  - dark red
+  - blue
+  - dark blue
+  - purple
+  - light purple
+  - dark purple
+
+# Halo around message (light through green filter - high G)
+background_colors:
+  - green
+  # - light green
+  - dark green
+  - yellow
+  # - light yellow
+  - cyan
+  - light cyan
+  - white
+  - gray
+  - light blue
+  - blue
+  # - light purple
+  # - purple
+
+# Rest of image (all colors for rainbow noise)
+noise_colors:
+  - red
+  - light red
+  - dark red
+  - orange
+  - light orange
+  - dark orange
+  - yellow
+  - light yellow
+  - dark yellow
+  - green
+  - light green
+  - dark green
+  - cyan
+  - light cyan
+  - dark cyan
+  - blue
+  - light blue
+  - dark blue
+  - purple
+  - light purple
+  - dark purple
+  - white
+  - gray

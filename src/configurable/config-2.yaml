@@ -1,0 +1,34 @@
+# Configurable anaglyph - plain English colors
+# Choose palette by filter: palette_red.yaml, palette_green.yaml, palette_blue.yaml
+# Edit color_map.yaml to change which RGB codes each color name maps to.
+#
+# Run (from project root): python3 src/configurable/anaglyph_configurable.py -c src/configurable/config.yaml
+
+palette_file: "palette_red.yaml"
+# palette_file: "palette_green.yaml"
+# palette_file: "palette_blue.yaml"
+
+message:
+  - "  S  A  Y"
+  - '  ""I   A  M'
+  - '   R  E  A  D  Y""'
+  - " "
+  - "   T  O"
+  - "   L  E  A  V  E\""
+  - "  T H  I  S"
+  - "   G  A  M  E"
+  - "   B  E  H  I  N  D"
+  - "."
+pixel: 4
+padding: 1
+font_size: 70  # override: larger = bigger text (default auto from width)
+font_path: "/System/Library/Fonts/Supplemental/Luminari.ttf"  # medieval Uncial (Latin); or Trattatello
+text_offset_x: 20  # pixels: negative = left, positive = right
+text_offset_y: 40  # pixels: negative = up, positive = down
+line_spacing: 15  # extra pixels between lines (e.g. 8, 12)
+halo_radius: 1
+mute_colors: 0
+width: 595
+height: 840
+output: "out-finals/2-anger.png"
+# seed: 42

@@ -1,0 +1,84 @@
+# Plain English color palette for BLUE filter anaglyph.
+# Blue filter passes B, blocks R and G. Message = dark (low B), halo = light (high B).
+#
+# Buckets (from anaglyph_filter_analysis.md):
+#   text_colors:      Dark through blue filter - red, green, yellow, orange (B≈0)
+#   background_colors: Light through blue filter - blue, cyan, magenta/purple, white
+#   noise_colors:     Rest of image - random mix
+
+available_colors:
+  - red
+  - light red
+  - dark red
+  - orange
+  - light orange
+  - dark orange
+  - yellow
+  - light yellow
+  - dark yellow
+  - green
+  - light green
+  - dark green
+  - cyan
+  - light cyan
+  - dark cyan
+  - blue
+  - light blue
+  - dark blue
+  - purple
+  - light purple
+  - dark purple
+  - white
+  - gray
+  - black
+
+# Message (dark through blue filter - low B)
+text_colors:
+  - red
+  - dark red
+  - green
+  - dark green
+  - yellow
+  - light yellow
+  - dark yellow
+  - orange
+  - dark orange
+
+# Halo around message (light through blue filter - high B)
+background_colors:
+  - blue
+  - light blue
+  - dark blue
+  - cyan
+  - light cyan
+  - dark cyan
+  - purple
+  - light purple
+  - dark purple
+  - white
+
+# Rest of image (all colors for rainbow noise)
+noise_colors:
+  - red
+  - light red
+  - dark red
+  - orange
+  - light orange
+  - dark orange
+  - yellow
+  - light yellow
+  - dark yellow
+  - green
+  - light green
+  - dark green
+  - cyan
+  - light cyan
+  - dark cyan
+  - blue
+  - light blue
+  - dark blue
+  - purple
+  - light purple
+  - dark purple
+  - white
+  - gray

@@ -1,0 +1,61 @@
+# Anaglyph Rainbow config - complementary colors for strong RGB filter contrast
+# Run (from project root): python3 src/rainbow/anaglyph_rainbow.py -c src/rainbow/anaglyph_rainbow_config.yaml
+#
+# Uses learnings from secret_anaglyph_message.js:
+# - Red filter: message = red family (high R), background = cyan family (low R)
+# - Green filter: message = green family (high G), background = magenta family (low G)
+# - Blue filter: message = blue family (high B), background = yellow family (low B)
+#
+# Params (per channel):
+#   pixel_size: 3-10. Block size (like JS "pixel"). Larger = chunkier.
+#   mix_ratio: 0.50-0.65. Stealth: both regions get both colors. Lower = harder to see without filter.
+#   difficulty: 0=easy, 4=balanced, 10=difficult, 20=hard, 50=random noise
+#   visibility: 0-1. Min channel value for message (higher = stronger contrast)
+#   noise: 0-15. Random variation per channel (adds rainbow effect)
+
+channels:
+  red:
+    message:
+      - " JUPITER"
+      - " THEN PLUTO"
+      - " THEN VEGAS"
+    visibility: 0.6
+    mix_ratio: 0.55
+    width: 800
+    height: 400
+    scale: 3
+    pixel_size: 25
+    difficulty: 1
+    noise: 8
+    # seed: 42
+
+  green:
+    message:
+      - "EARTH"
+      - " TO THE MOON"
+    visibility: 0.6
+    mix_ratio: 0.55
+    width: 800
+    height: 400
+    scale: 3
+    pixel_size: 25
+    difficulty: 1
+    noise: 8
+    # seed: 42
+
+  blue:
+    message:
+      - " MARS TO"
+      - " VENUS AND UP"
+      - " TO MERCURY"
+    visibility: 0.6
+    mix_ratio: 0.55
+    width: 800
+    height: 400
+    scale: 3
+    pixel_size: 25
+    difficulty: 1
+    noise: 8
+    # seed: 42
+
+output: "out/anaglyph_rainbow_output"

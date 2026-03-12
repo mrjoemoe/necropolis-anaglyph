@@ -1,0 +1,12 @@
+# Configurable anaglyph - GREEN filter
+# Run: python3 src/configurable/anaglyph_configurable.py -c src/configurable/config_green.yaml
+
+palette_file: "palette_green.yaml"
+
+message: "HELLO"
+pixel: 5
+padding: 14
+halo_radius: 3
+width: 400
+output: "out/anaglyph_configurable_green.png"
+# seed: 42
